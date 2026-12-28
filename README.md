@@ -87,8 +87,9 @@ to refresh the list. Use **Update Config** for changes to the profile itself.
 - Turn on **Settings → UDP → Enable Relay** and **Include All Networks**.
   Turn off **Global Routing → Enable Fallback** to avoid switching nodes.
   Use **Always On** for automatic reconnection where available.
-- DNS for direct domains uses Cloudflare DoH through the proxy. The backup repeats
-  the same endpoint because an empty backup selects the system resolver.
+- Domains in `direct.list` use AliDNS over HTTPS for local CDN selection.
+  AliDNS can see those queries and your public IP. Default and fallback DNS use
+  Cloudflare DoH through the proxy. An empty fallback selects the system resolver.
 - Direct access applies to matching hosts in any app. Shared services and IP-only
   calls, including some meeting media, stay proxied. A node without UDP support
   can cause calls to fail. Direct connections expose your network IP to those hosts.
