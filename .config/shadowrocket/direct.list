@@ -33,6 +33,13 @@ DOMAIN,mmbiz.qpic.cn
 DOMAIN,mmbiz.qlogo.cn
 DOMAIN,thirdwx.qlogo.cn
 
+# WeChat Moments
+DOMAIN,mmsns.qpic.cn
+DOMAIN,shmmsns.qpic.cn
+DOMAIN,szmmsns.qpic.cn
+DOMAIN,shzjwxsns.video.qq.com
+DOMAIN,szzjwxsns.video.qq.com
+
 # Tencent Meeting
 # https://meeting.tencent.com/support/topic/1929/
 DOMAIN-SUFFIX,meeting.tencent.com
