@@ -75,6 +75,30 @@ file:
 ~/.config/yabai/yabairc
 ```
 
+## Shadowrocket
+
+Import [proxy.conf](https://raw.githubusercontent.com/chu-jiaming/dotfiles/main/.config/shadowrocket/proxy.conf)
+via **Config → +**, select **Use Config**, then set **Home → Global Routing → Config**.
+Shadowrocket downloads the profile separately from Stow. Edit
+[direct.list](.config/shadowrocket/direct.list), push to `main`, then use **Compile Config**
+to refresh the list. Use **Update Config** for changes to the profile itself.
+
+- Use a proxy node with an IP address. A node hostname may require system DNS before the tunnel starts.
+- Turn on **Settings → UDP → Enable Relay** and **Include All Networks**.
+  Turn off **Global Routing → Enable Fallback** to avoid switching nodes.
+  Use **Always On** for automatic reconnection where available.
+- DNS for direct domains uses Cloudflare DoH through the proxy. The backup repeats
+  the same endpoint because an empty backup selects the system resolver.
+- Direct access applies to matching hosts in any app. Shared services and IP-only
+  calls, including some meeting media, stay proxied. A node without UDP support
+  can cause calls to fail. Direct connections expose your network IP to those hosts.
+- The profile only governs traffic captured by Shadowrocket. Existing direct connections
+  can survive a node outage. The profile cannot block traffic after the VPN stops.
+
+Check **Config → Test Rule** with `www.bilibili.com`, `mp.weixin.qq.com` and
+`meeting.tencent.com` (DIRECT), then `www.qq.com` and `example.org` (PROXY).
+Keep credentials, subscription URLs and exported client state out of this public repository.
+
 ---
 
 # ⌨️ Shortcut Keys

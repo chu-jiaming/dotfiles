@@ -1,0 +1,48 @@
+# Bilibili
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.cn
+DOMAIN-SUFFIX,bilibili.net
+DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,biliimg.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,hdslb.net
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,bilivideo.net
+DOMAIN-SUFFIX,acgvideo.com
+
+# WeChat
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,wx.qq.com
+DOMAIN-SUFFIX,wxs.qq.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,wx.gtimg.com
+DOMAIN-SUFFIX,wxapp.tc.qq.com
+DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
+DOMAIN,weixin110.qq.com
+DOMAIN,vweixinf.tc.qq.com
+DOMAIN,vweixinthumb.tc.qq.com
+DOMAIN,wx.qlogo.cn
+DOMAIN,wx.qpic.cn
+DOMAIN,mmbiz.qpic.cn
+DOMAIN,mmbiz.qlogo.cn
+DOMAIN,thirdwx.qlogo.cn
+
+# Tencent Meeting
+# https://meeting.tencent.com/support/topic/1929/
+DOMAIN-SUFFIX,meeting.tencent.com
+DOMAIN-SUFFIX,meeting.qq.com
+DOMAIN-SUFFIX,wemeet.tencent.com
+DOMAIN-SUFFIX,wemeet.qq.com
+DOMAIN-SUFFIX,tencentmeeting.cn
+DOMAIN,work.medialab.qq.com
+DOMAIN,wemeet.ctrl.qq.com
+DOMAIN,wemeet.rc.qq.com
+DOMAIN,wemeet-da2.qq.com
+DOMAIN,meeting-75420.picgzc.qpic.cn
+DOMAIN,meeting-75420.gzc.vod.tencent-cloud.com
