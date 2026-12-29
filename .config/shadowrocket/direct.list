@@ -40,6 +40,22 @@ DOMAIN,szmmsns.qpic.cn
 DOMAIN,shzjwxsns.video.qq.com
 DOMAIN,szzjwxsns.video.qq.com
 
+# DingTalk
+# https://github.com/v2fly/domain-list-community/blob/master/data/dingtalk
+DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,dingtalk.cn
+DOMAIN-SUFFIX,dingtalk.net
+DOMAIN-SUFFIX,dingtalkapps.com
+DOMAIN-SUFFIX,dingtalkcloud.com
+DOMAIN-SUFFIX,ztna-dingtalk.com
+DOMAIN-SUFFIX,dingding.xin
+DOMAIN-SUFFIX,dingstore.cn
+DOMAIN-SUFFIX,ddurl.to
+DOMAIN-SUFFIX,laiwang.com
+DOMAIN-SUFFIX,lwurl.to
+DOMAIN,aliding.alibaba.com
+DOMAIN,alidocs.oss-cn-zhangjiakou.aliyuncs.com
+
 # Tencent Meeting
 # https://meeting.tencent.com/support/topic/1929/
 DOMAIN-SUFFIX,meeting.tencent.com
